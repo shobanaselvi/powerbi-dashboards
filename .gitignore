@@ -1,0 +1,17 @@
+# Local configuration and logs
+.env
+.env.*
+!.env.example
+*.log
+
+# Temporary and recovery files
+*.tmp
+*.bak
+*.pbix.autosave
+*.pbit.autosave
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
